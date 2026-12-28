@@ -1,5 +1,5 @@
 <p>
-<a href="https://www.banglaitstudio.tech">
+<a href="https://banglaitstudio.vercel.app">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/banglaitstudio/banglaitstudio/main/assets/banner-still.webp">
     <img src="assets/banner.webp" alt="BanglaIT Studio. Built in Bangladesh, shipped everywhere. A white jet above pink evening clouds" width="100%">
@@ -11,7 +11,7 @@
 
 <p>
   <a href="https://wa.me/8801924515706?text=Hi%20BanglaIT%20Studio%2C%20I%20want%20to%20start%20a%20project."><img src="assets/btn-start.svg" alt="Start a project" height="46"></a>&nbsp;
-  <a href="https://www.banglaitstudio.tech"><img src="assets/btn-website.svg" alt="Visit banglaitstudio.tech" height="46"></a>
+  <a href="https://banglaitstudio.vercel.app"><img src="assets/btn-website.svg" alt="Visit banglaitstudio.tech" height="46"></a>
 </p>
 
 <sub>3+ years building for the web &nbsp;·&nbsp; 10+ developers &nbsp;·&nbsp; Delivery from 2 days</sub>
@@ -29,13 +29,13 @@
       <a href="https://storyarcproductionbd.com/"><img src="assets/work/storyarc.webp" alt="StoryArc, home page" width="100%"></a><br>
       <b><a href="https://storyarcproductionbd.com/">StoryArc</a></b><br>
       Ad film and brand content agency in Dhaka, with a film-reel hero and work by category<br>
-      <sub><a href="https://www.banglaitstudio.tech/work/storyarc">Case study</a></sub>
+      <sub><a href="https://banglaitstudio.vercel.app/work/storyarc">Case study</a></sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://www.tokkhok.camp/"><img src="assets/work/tokkhok.webp" alt="Tokkhok Camp &amp; Craft, home page" width="100%"></a><br>
       <b><a href="https://www.tokkhok.camp/">Tokkhok Camp &amp; Craft</a></b><br>
       Riverside campsite and glamping retreat in Lama, Bandarban<br>
-      <sub><a href="https://www.banglaitstudio.tech/work/tokkhok">Case study</a></sub>
+      <sub><a href="https://banglaitstudio.vercel.app/work/tokkhok">Case study</a></sub>
     </td>
   </tr>
   <tr>
@@ -43,13 +43,13 @@
       <a href="https://myvectorfile-website.vercel.app/"><img src="assets/work/myvectorfile.webp" alt="MyVectorFile, home page" width="100%"></a><br>
       <b><a href="https://myvectorfile-website.vercel.app/">MyVectorFile</a></b><br>
       Vector redrawing studio that turns imperfect originals into clean artwork<br>
-      <sub><a href="https://www.banglaitstudio.tech/work/myvectorfile">Case study</a></sub>
+      <sub><a href="https://banglaitstudio.vercel.app/work/myvectorfile">Case study</a></sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://senz-website-three.vercel.app/"><img src="assets/work/senz.webp" alt="SenZ, home page" width="100%"></a><br>
       <b><a href="https://senz-website-three.vercel.app/">SenZ</a></b><br>
       Discord growth shop with product pages, order tracking and automatic delivery<br>
-      <sub><a href="https://www.banglaitstudio.tech/work/senz">Case study</a></sub>
+      <sub><a href="https://banglaitstudio.vercel.app/work/senz">Case study</a></sub>
     </td>
   </tr>
   <tr>
@@ -57,13 +57,13 @@
       <a href="https://abdur-rahi.xyz/"><img src="assets/work/abdur-rahi.webp" alt="Abdur Rahi, home page" width="100%"></a><br>
       <b><a href="https://abdur-rahi.xyz/">Abdur Rahi</a></b><br>
       Developer portfolio with live Discord presence, booking and a hire-me flow<br>
-      <sub><a href="https://www.banglaitstudio.tech/work/abdur-rahi">Case study</a></sub>
+      <sub><a href="https://banglaitstudio.vercel.app/work/abdur-rahi">Case study</a></sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://sadmanportfolio-kappa.vercel.app/"><img src="assets/work/sadman-tixer.webp" alt="Sadman Tixer, home page" width="100%"></a><br>
       <b><a href="https://sadmanportfolio-kappa.vercel.app/">Sadman Tixer</a></b><br>
       Web developer portfolio<br>
-      <sub><a href="https://www.banglaitstudio.tech/work/sadman-tixer">Case study</a></sub>
+      <sub><a href="https://banglaitstudio.vercel.app/work/sadman-tixer">Case study</a></sub>
     </td>
   </tr>
 </table>
@@ -187,7 +187,7 @@
 
 **Can I cancel?** Yes, at any time. Before work starts you get everything back. During the project we keep the part that covers the work already done. A launched site is not refunded.
 
-Everything else is in the [terms of service](https://www.banglaitstudio.tech/terms).
+Everything else is in the [terms of service](https://banglaitstudio.vercel.app/terms).
 
 </details>
 
@@ -202,4 +202,4 @@ Everything else is in the [terms of service](https://www.banglaitstudio.tech/ter
   <a href="https://www.instagram.com/banglaitstudio/"><img src="assets/btn-instagram.svg" alt="Instagram" height="46"></a>
 </p>
 
-<sub><a href="https://www.banglaitstudio.tech">banglaitstudio.tech</a> &nbsp;·&nbsp; <a href="mailto:support@banglaitstudio.tech">support@banglaitstudio.tech</a> &nbsp;·&nbsp; Dhaka, Bangladesh, working worldwide</sub>
+<sub><a href="https://banglaitstudio.vercel.app">banglaitstudio.tech</a> &nbsp;·&nbsp; <a href="mailto:support@banglaitstudio.tech">support@banglaitstudio.tech</a> &nbsp;·&nbsp; Dhaka, Bangladesh, working worldwide</sub>
